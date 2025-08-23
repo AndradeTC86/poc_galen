@@ -1,0 +1,19 @@
+{
+  "name": "poc_galen",
+  "version": "1.0.0",
+  "description": "POC para estudo do framework de automação de testes Galen",
+  "main": "index.js",
+  "scripts": {
+    "test:galen": "java -jar ./tools/galen-2.4.4.jar test galen.test --htmlreport reports"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AndradeTC86/poc_galen.git"
+  },
+  "author": "thiago.andrade",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/AndradeTC86/poc_galen/issues"
+  },
+  "homepage": "https://github.com/AndradeTC86/poc_galen#readme"
+}

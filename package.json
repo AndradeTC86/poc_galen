@@ -4,7 +4,8 @@
   "description": "POC para estudo do framework de automação de testes Galen",
   "main": "index.js",
   "scripts": {
-    "test:galen": "java -jar ./tools/galen-2.4.4.jar test galen.test --htmlreport reports"
+    "test": "java -jar ./tools/galen-2.4.4.jar test tests/ --htmlreport reports",
+    "test:galen": "java -jar ./tools/galen-2.4.4.jar test tests/ --htmlreport reports"
   },
   "repository": {
     "type": "git",
@@ -15,5 +16,8 @@
   "bugs": {
     "url": "https://github.com/AndradeTC86/poc_galen/issues"
   },
-  "homepage": "https://github.com/AndradeTC86/poc_galen#readme"
+  "homepage": "https://github.com/AndradeTC86/poc_galen#readme",
+  "devDependencies": {
+    "chromedriver": "^159.0.1"
+  }
 }
